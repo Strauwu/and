@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Анкета пользователя</string>
+    <string name="name">Имя</string>
+    <string name="age">Возраст</string>
+    <string name="gender">Пол</string>
+    <string name="male">Мужской</string>
+    <string name="female">Женский</string>
+    <string name="subscribe">Получать новости</string>
+    <string name="submit">Отправить</string>
+    <string name="summary">Ваши данные:</string>
+    <string name="name_summary">Имя: %s</string>
+    <string name="age_summary">Возраст: %s</string>
+    <string name="gender_summary">Пол: %s</string>
+    <string name="subscribe_summary">Подписка: %s</string>
+    <string name="yes">да</string>
+    <string name="no">нет</string>
+</resources>
